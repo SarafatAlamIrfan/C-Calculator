@@ -60,23 +60,6 @@ Using GCC on Windows / Linux / macOS:
 ```bash
 gcc -o c_calculator main.c -lm
 ```
-
----
-
-## 🚀 Usage Guide
-
-1. **Run the compiled executable:**
-   ```bash
-   ./c_calculator
-   ```
-2. **Navigate the Menu:**
-   - Enter the number corresponding to your desired operation from the interactive menu.
-3. **Continuous Calculation:**
-   - Performing an arithmetic operation sets an internal state flag (`k=1`), allowing you to perform subsequent operations on the existing result directly.
-   - Select option **22 (Clear)** to clear existing calculations and start a new calculation chain.
-4. **Exit:**
-   - Choose option **23 (Exit)** to terminate the program.
-
 ---
 
 ## 👥 Contributors
