@@ -81,9 +81,9 @@ gcc -o c_calculator main.c -lm
 
 ## 👥 Contributors
 
-- **Miftahul Islam Tashfin** [https://github.com/SarafatAlamIrfan/] 
-- **Md Sarafat Alam Mozumder**
-- **Sadia Islam Dia**
+- **Miftahul Islam Tashfin** [https://github.com/tashfinn]
+- **Md Sarafat Alam Mozumder** [https://github.com/SarafatAlamIrfan/] 
+- **Sadia Islam Dia** [https://github.com/SadiaIslamDia]
 
 ---
 
